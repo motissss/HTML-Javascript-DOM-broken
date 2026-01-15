@@ -59,7 +59,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     taskListContainer.appendChild(listItem);
   }
-
+  addTaskButton.addEventListener("click", addTask)
   function addTask() {
     const taskText = taskInput.value.trim();
 
@@ -70,7 +70,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     createTaskElement(taskText, false);
     saveTasks();
-
+    
     taskInput.value = "";
     taskInput.focus();
   }
